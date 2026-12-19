@@ -1,0 +1,1 @@
+A short practice file for integrity verification.
